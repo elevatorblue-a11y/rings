@@ -98,7 +98,7 @@
       }, 180);
     }
     worlds.forEach(function (w, i) {
-      var tab = el("button", { class: "tab", role: "tab", id: "tab-" + w.key, "aria-controls": "world-panel", type: "button", text: w.name });
+      var tab = el("button", { class: "tab", role: "tab", id: "tab-" + w.key, "aria-controls": "world-panel", type: "button", text: w.title });
       tab.style.setProperty("--c", colorOf(w));
       tab.addEventListener("click", function () { if (tab.getAttribute("aria-selected") !== "true") show(i, false, true); });
       tab.addEventListener("keydown", function (e) {
