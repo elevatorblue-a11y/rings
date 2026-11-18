@@ -17,8 +17,7 @@
   // A creature's picture, idling gently (see .pic in site.css): plants sway from their base, space machines hover and
   // everyone else bobs, each at its own pace. Those with eyelids in the game also blink now and then, with an eyes-shut
   // copy of the picture on top (creatures/blink/L<n>.png, painted by the game project's Tools/scripts/site/make_blinks.sh).
-  var BLINKS = [1, 2, 3, 4, 5, 6, 7, 8, 10, 12, 13, 14, 15, 16, 17, 19, 20, 26, 28, 34, 36, 37, 38, 39, 40, 41, 43, 45, 46, 47, 49,
-                50, 51, 52, 53, 54, 67, 68, 69, 70, 71, 72, 73, 75, 76, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87];
+  var BLINKS = [1, 2, 3, 4, 5, 6, 7, 8, 10, 12, 13, 14, 15, 16, 17, 19, 20, 26, 28, 34, 36, 37, 38, 39, 40, 41, 43, 45, 46, 47, 49, 50, 51, 52, 53, 54, 67, 68, 69, 70, 71, 72, 73, 75, 76];
   var SWAY = [9, 11, 24, 27, 35, 48, 74], HOVER = [21, 22, 23, 25, 29, 30];
   function pic(n) {
     var kind = SWAY.indexOf(n) >= 0 ? " sway" : HOVER.indexOf(n) >= 0 ? " hover" : "";

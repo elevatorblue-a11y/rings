@@ -3,7 +3,7 @@ window.RINGS_WORLDS = [
  {
   "key": "ocean",
   "name": "Ocean",
-  "title": "The Ocean",
+  "title": "Ocean Wonder",
   "welcome": "Dive in! Send bubbles up to float the rings onto ten friendly sea creatures.",
   "levels": [
    {
@@ -126,7 +126,7 @@ window.RINGS_WORLDS = [
  {
   "key": "desert",
   "name": "Desert",
-  "title": "The Desert",
+  "title": "Desert Life",
   "welcome": "Sun, sand and spiky friends! Watch out for wind, quicksand and tricky mirages.",
   "levels": [
    {
@@ -243,119 +243,120 @@ window.RINGS_WORLDS = [
   ]
  },
  {
-  "key": "space",
-  "name": "Space",
-  "title": "Outer Space",
-  "welcome": "Blast off! Gravity is gentle up here, so the rings float high and drift down slowly.",
+  "key": "arctic",
+  "name": "Arctic",
+  "title": "Polar Adventure",
+  "welcome": "Brrr! Ice, snow and the midnight sun. Meet the bears, birds and whales of the far north.",
   "levels": [
    {
-    "n": 21,
-    "name": "Launch Pad",
-    "creature": "Rockets",
+    "n": 45,
+    "name": "Polar Bear Point",
+    "creature": "Polar Bears",
     "facts": [
-     "A rocket pushes hot gas out of its bottom really fast, and that pushes the rocket up!",
-     "To stay in orbit around Earth, a spacecraft zooms at about 17,500 miles an hour.",
-     "The Saturn V rocket that carried astronauts to the Moon was taller than a 30-story building.",
-     "A rocket can reach orbit around Earth in only about nine minutes."
+     "Under its thick white fur, a polar bear's skin is black.",
+     "A polar bear's nose is so good, it can smell a seal from far away.",
+     "Polar bears are strong swimmers. Their big front paws work like paddles.",
+     "Polar bear cubs are born in snug dens dug into the snow."
     ]
    },
    {
-    "n": 22,
-    "name": "Satellite Spin",
-    "creature": "Satellites",
+    "n": 46,
+    "name": "Ice Floes",
+    "creature": "Arctic Terns",
     "facts": [
-     "The very first satellite, Sputnik 1, was about the size of a beach ball.",
-     "Thousands of satellites circle Earth, helping with maps, weather and phone calls.",
-     "The Moon is Earth's own natural satellite!",
-     "Satellites use solar panels to make electricity from sunlight."
+     "Every year, Arctic terns fly from the Arctic to Antarctica and back. That's the longest trip any animal makes!",
+     "Arctic terns follow summer around the world, so they see more daylight than any other animal.",
+     "Arctic terns dive headfirst into the water to catch little fish.",
+     "Ice floes are big, flat pieces of floating sea ice that drift with the wind and the water."
     ]
    },
    {
-    "n": 23,
-    "name": "Space Station",
-    "creature": "Robot Arms",
+    "n": 47,
+    "name": "Caribou Crossing",
+    "creature": "Caribou",
     "facts": [
-     "The International Space Station zooms all the way around Earth about 16 times every day.",
-     "Astronauts on the space station see about 16 sunrises and 16 sunsets every day!",
-     "The station's big robot arm can move along the outside of the station, end over end like an inchworm.",
-     "The space station is about as big as a football field."
+     "Both girl and boy caribou grow antlers. They're the only kind of deer where both do!",
+     "Caribou are strong swimmers, and they swim across wide rivers on their long journeys.",
+     "A caribou's big hooves work like snowshoes on snow and like paddles in water.",
+     "In Europe and Asia, caribou are called reindeer."
     ]
    },
    {
-    "n": 24,
-    "name": "Space Garden",
-    "creature": "Space Flowers",
+    "n": 48,
+    "name": "Sun Chasers",
+    "creature": "Arctic Poppies",
     "facts": [
-     "Astronauts have grown lettuce on the space station, and got to eat it!",
-     "Zinnia flowers bloomed on the space station in 2016.",
-     "With no 'down' to feel in space, plants use light to tell which way to grow.",
-     "Space plants grow in little pillows of soil, with water fed right to their roots."
+     "Arctic poppy flowers turn to follow the sun as it moves across the sky.",
+     "A poppy's cup-shaped flower catches the sun's warmth, and little insects come inside to warm up.",
+     "In the Arctic summer, the sun doesn't set at all for weeks. It's called the midnight sun.",
+     "Arctic poppies grow low to the ground, out of the cold wind."
     ]
    },
    {
-    "n": 25,
-    "name": "Asteroid Belt",
-    "creature": "Asteroid Landers",
+    "n": 49,
+    "name": "Walrus Rest",
+    "creature": "Walruses",
     "facts": [
-     "Most asteroids live in the asteroid belt, between Mars and Jupiter.",
-     "Some asteroids even have their own tiny moons!",
-     "The OSIRIS-REx probe scooped up dust from the asteroid Bennu and brought it back to Earth in 2023.",
-     "Scientists use big telescopes to keep track of asteroids and where they are going."
+     "Walruses use their long tusks to help pull themselves out of the water onto the ice.",
+     "A walrus's whiskers are so sensitive, it can feel for clams on the dark sea floor.",
+     "Walruses rest on floating sea ice, often snuggled together in big groups.",
+     "Both boy and girl walruses grow tusks."
     ]
    },
    {
-    "n": 26,
-    "name": "Meteor Shower",
-    "creature": "Mars Rovers",
+    "n": 50,
+    "name": "Beluga Bay",
+    "creature": "Harp Seals",
     "facts": [
-     "Mars looks red because its dust is full of rust!",
-     "The Curiosity rover on Mars is about the size of a car.",
-     "The Perseverance rover brought a little helicopter to Mars, and it flew!",
-     "Shooting stars are tiny bits of space dust burning up as they zoom into the air."
+     "Belugas are sometimes called sea canaries, because they chirp, whistle and click.",
+     "Belugas can blow rings of bubbles, a bit like smoke rings!",
+     "Harp seal pups are born with fluffy white fur.",
+     "Grown-up harp seals have a dark marking on their backs shaped a bit like a harp."
     ]
    },
    {
-    "n": 27,
-    "name": "Black Hole",
-    "creature": "Space Crystals",
+    "n": 51,
+    "name": "Hare Huddle",
+    "creature": "Arctic Hares",
     "facts": [
-     "A black hole pulls so hard that not even light can escape from it!",
-     "There is a giant black hole in the middle of our own galaxy, the Milky Way.",
-     "Scientists took the very first picture of a black hole in 2019.",
-     "Some meteorites that fall to Earth have tiny diamonds inside them!"
+     "Arctic hares sometimes gather in big groups, and they huddle together to keep warm.",
+     "An Arctic hare can stand up and hop on just its back legs, like a little kangaroo!",
+     "The tips of an Arctic hare's ears stay black, even when the rest of its fur is snowy white.",
+     "Arctic hares have thick fur on the bottoms of their feet, like built-in snow boots."
     ]
    },
    {
-    "n": 28,
-    "name": "Gravity Waves",
-    "creature": "Robots",
+    "n": 52,
+    "name": "Iceberg Calving",
+    "creature": "Puffins",
     "facts": [
-     "On Jupiter, gravity is so strong you would weigh more than twice as much as on Earth.",
-     "Astronauts on the space station float because they are falling around Earth all the time!",
-     "A robot astronaut named Robonaut went to work on the space station.",
-     "Gravity is what keeps the Moon going around Earth."
+     "A puffin can carry lots of little fish in its beak all at once.",
+     "Puffins flap their wings up to 400 times a minute when they fly.",
+     "Puffins use their wings to swim underwater, a bit like flying.",
+     "When a chunk of ice breaks off a glacier and falls into the sea, it's called calving.",
+     "Ice floats! Only about one-tenth of an iceberg sticks up above the water."
     ]
    },
    {
-    "n": 29,
-    "name": "Wormholes",
-    "creature": "Rocket Planes",
+    "n": 53,
+    "name": "Northern Lights",
+    "creature": "Arctic Wolves",
     "facts": [
-     "The space shuttle took off like a rocket and landed on a runway like a plane.",
-     "The space shuttle's cargo bay was big enough to carry a school bus!",
-     "Space shuttles helped build the International Space Station.",
-     "A wormhole is an idea from science: a shortcut through space. No one has ever found a real one!"
+     "Wolves howl to call their pack together, and to tell other packs where they are.",
+     "A wolf's howl can be heard miles away across the open snow.",
+     "Arctic wolves stay white all year, to blend in with the snow.",
+     "The northern lights happen when tiny bits from the Sun make the air high above Earth glow."
     ]
    },
    {
-    "n": 30,
-    "name": "Deep Space",
-    "creature": "Space Probes",
+    "n": 54,
+    "name": "Orca Storm",
+    "creature": "Orcas",
     "facts": [
-     "Voyager 1 is the farthest spacecraft from Earth: more than 15 billion miles away!",
-     "The Voyager probes carry a golden record with music and sounds from Earth.",
-     "Voyager 1 launched in 1977, and it is still sending messages home.",
-     "A radio message from Voyager 1 takes almost a whole day to reach Earth."
+     "Orcas are also called killer whales, but they're really the biggest kind of dolphin!",
+     "A male orca's back fin can be taller than a grown-up person.",
+     "Orcas live in families called pods, and each pod has its own calls.",
+     "Orcas sometimes leap right out of the water. That's called breaching!"
     ]
    }
   ]
@@ -363,7 +364,7 @@ window.RINGS_WORLDS = [
  {
   "key": "rainforest",
   "name": "Rain Forest",
-  "title": "The Rain Forest",
+  "title": "Rainy Jungle",
   "welcome": "Warm, wet and wild! Swing, sip and splash with your jungle friends under the trees.",
   "levels": [
    {
@@ -462,7 +463,7 @@ window.RINGS_WORLDS = [
      "A chameleon's eyes move on their own, so it can look two different ways at once!",
      "A chameleon's sticky tongue can be longer than its whole body, and it shoots out super fast.",
      "Chameleons change color mostly to show how they feel, and to warm up or cool down.",
-     "A chameleon can wrap its tail round a branch and hold on, like an extra hand."
+     "A chameleon can wrap its tail around a branch and hold on, like an extra hand."
     ]
    },
    {
@@ -481,7 +482,7 @@ window.RINGS_WORLDS = [
  {
   "key": "savanna",
   "name": "Savanna",
-  "title": "The Savanna",
+  "title": "Wild Savanna",
   "welcome": "Golden grass and acacia trees! Meet the giraffes, zebras and elephants of Kenya.",
   "levels": [
    {
@@ -598,239 +599,237 @@ window.RINGS_WORLDS = [
   ]
  },
  {
-  "key": "arctic",
-  "name": "Arctic",
-  "title": "The Arctic",
-  "welcome": "Brrr! Ice, snow and the midnight sun. Meet the bears, birds and whales of the far north.",
+  "key": "bugs",
+  "name": "Tiny Bugs",
+  "title": "Tiny Bugs",
+  "welcome": "Shrink down! In the garden, grass towers like trees. Meet the busy little bugs that live there.",
   "levels": [
    {
-    "n": 45,
-    "name": "Polar Bear Point",
-    "creature": "Polar Bears",
+    "n": 89,
+    "name": "Grass Tops",
+    "creature": "Ladybugs",
     "facts": [
-     "Under its thick white fur, a polar bear's skin is black.",
-     "A polar bear's nose is so good, it can smell a seal from far away.",
-     "Polar bears are strong swimmers. Their big front paws work like paddles.",
-     "Polar bear cubs are born in snug dens dug into the snow."
+     "A ladybug's bright colors warn birds that it tastes bad.",
+     "Ladybugs eat aphids, tiny bugs that harm plants. One ladybug can eat thousands of them!",
+     "A ladybug keeps its thin flying wings folded up under its hard, spotty wing cases.",
+     "Not all ladybugs are red. Some are yellow, orange or even black!"
     ]
    },
    {
-    "n": 46,
-    "name": "Ice Floes",
-    "creature": "Arctic Terns",
+    "n": 90,
+    "name": "Dewdrop Morning",
+    "creature": "Grasshoppers",
     "facts": [
-     "Every year, Arctic terns fly from the Arctic to Antarctica and back. That's the longest trip any animal makes!",
-     "Arctic terns follow summer around the world, so they see more daylight than any other animal.",
-     "Arctic terns dive headfirst into the water to catch little fish.",
-     "Ice floes are big, flat pieces of floating sea ice that drift with the wind and the water."
+     "Grasshoppers hear with ears on their bellies, just behind their back legs!",
+     "A grasshopper can jump about 20 times the length of its body.",
+     "Many grasshoppers sing by rubbing their back legs against their wings.",
+     "Once in a while, a grasshopper is born bright pink!"
     ]
    },
    {
-    "n": 47,
-    "name": "Caribou Crossing",
-    "creature": "Caribou",
+    "n": 91,
+    "name": "Ant Highway",
+    "creature": "Leafcutter Ants",
     "facts": [
-     "Both girl and boy caribou grow antlers. They're the only kind of deer where both do!",
-     "Caribou are strong swimmers, and they swim across wide rivers on their long journeys.",
-     "A caribou's big hooves work like snowshoes on snow and like paddles in water.",
-     "In Europe and Asia, caribou are called reindeer."
+     "Leafcutter ants don't eat the leaves. They use them to grow a fungus garden, and they eat the fungus!",
+     "A leafcutter ant can carry a leaf piece many times heavier than itself.",
+     "Tiny ants sometimes ride on the leaves to keep pesky flies away.",
+     "Leafcutter ants live in giant underground nests that can hold millions of ants."
     ]
    },
    {
-    "n": 48,
-    "name": "Midnight Sun",
-    "creature": "Arctic Poppies",
+    "n": 92,
+    "name": "Inchworm Twig",
+    "creature": "Inchworms",
     "facts": [
-     "Arctic poppy flowers turn to follow the sun as it moves across the sky.",
-     "A poppy's cup-shaped flower catches the sun's warmth, and little insects come inside to warm up.",
-     "In the Arctic summer, the sun doesn't set at all for weeks. It's called the midnight sun.",
-     "Arctic poppies grow low to the ground, out of the cold wind."
+     "An inchworm is a caterpillar. It will grow up to be a moth.",
+     "Inchworms walk in loops: front feet forward, then back feet up to meet them.",
+     "When it's scared, an inchworm stands stiff and still to look like a twig.",
+     "Inchworms have legs only at their front and back ends, with none in the middle."
     ]
    },
    {
-    "n": 49,
-    "name": "Walrus Rest",
-    "creature": "Walruses",
+    "n": 93,
+    "name": "Dragonfly Pond",
+    "creature": "Dragonflies",
     "facts": [
-     "Walruses use their long tusks to help pull themselves out of the water onto the ice.",
-     "A walrus's whiskers are so sensitive, it can feel for clams on the dark sea floor.",
-     "Walruses rest on floating sea ice, often snuggled together in big groups.",
-     "Both boy and girl walruses grow tusks."
+     "Dragonflies can fly forward, backward, up and down, and even hover in one spot.",
+     "A dragonfly's huge eyes let it see almost all the way around itself.",
+     "On a hot day, a dragonfly points its tail at the sun, so less of its body gets warm.",
+     "Baby dragonflies live underwater for months, or even years, before they fly."
     ]
    },
    {
-    "n": 50,
-    "name": "Beluga Bay",
-    "creature": "Harp Seals",
+    "n": 94,
+    "name": "Stick Insect Sway",
+    "creature": "Stick Insects",
     "facts": [
-     "Belugas are sometimes called sea canaries, because they chirp, whistle and click.",
-     "Belugas can blow rings of bubbles, a bit like smoke rings!",
-     "Harp seal pups are born with fluffy white fur.",
-     "Grown-up harp seals have a dark marking on their backs shaped a bit like a harp."
+     "Stick insects look so much like twigs that birds pass right by them.",
+     "Some stick insects sway back and forth, like a twig in the wind.",
+     "The longest stick insects are longer than your arm!",
+     "A young stick insect can grow back a lost leg."
     ]
    },
    {
-    "n": 51,
-    "name": "Hare Huddle",
-    "creature": "Arctic Hares",
+    "n": 95,
+    "name": "Spider Garden",
+    "creature": "Jumping Spiders",
     "facts": [
-     "Arctic hares sometimes gather in big groups, and they huddle together to keep warm.",
-     "An Arctic hare can stand up and hop on just its back legs, like a little kangaroo!",
-     "The tips of an Arctic hare's ears stay black, even when the rest of its fur is snowy white.",
-     "Arctic hares have thick fur on the bottoms of their feet, like built-in snow boots."
+     "Jumping spiders have eight eyes, and the two big ones in front see in sharp detail.",
+     "A jumping spider can leap many times its own body length.",
+     "Before it jumps, a jumping spider ties on a safety line of silk.",
+     "Spiders aren't insects. Insects have six legs, and spiders have eight."
     ]
    },
    {
-    "n": 52,
-    "name": "Iceberg Calving",
-    "creature": "Puffins",
+    "n": 96,
+    "name": "Bumblebee Buzz",
+    "creature": "Foxgloves",
     "facts": [
-     "A puffin can carry lots of little fish in its beak all at once.",
-     "Puffins flap their wings up to 400 times a minute when they fly.",
-     "Puffins use their wings to swim underwater, a bit like flying.",
-     "When a chunk of ice breaks off a glacier and falls into the sea, it's called calving.",
-     "Ice floats! Only about one-tenth of an iceberg sticks up above the water."
+     "Bumblebees buzz flowers to shake the pollen loose. It's called buzz pollination.",
+     "Spots inside a foxglove flower lead bees to the sweet nectar.",
+     "A bumblebee is fuzzy all over, and the fuzz picks up pollen from flower to flower.",
+     "Bumblebees can fly on cool days, because they shiver to warm up first."
     ]
    },
    {
-    "n": 53,
-    "name": "Northern Lights",
-    "creature": "Arctic Wolves",
+    "n": 97,
+    "name": "Mantis Lookout",
+    "creature": "Praying Mantises",
     "facts": [
-     "Wolves howl to call their pack together, and to tell other packs where they are.",
-     "A wolf's howl can be heard miles away across the open snow.",
-     "Arctic wolves stay white all year, to blend in with the snow.",
-     "The northern lights happen when tiny bits from the Sun make the air high above Earth glow."
+     "A praying mantis can turn its head to look over its shoulder.",
+     "A mantis holds its front legs together, as if it's praying. That's how it got its name.",
+     "When it's startled, a mantis raises its front legs and spreads its wings to look bigger.",
+     "A mantis sways side to side, like a leaf in the breeze, while it watches for food."
     ]
    },
    {
-    "n": 54,
-    "name": "Orca Storm",
-    "creature": "Orcas",
+    "n": 98,
+    "name": "Beetle Battle",
+    "creature": "Stag Beetles",
     "facts": [
-     "Orcas are also called killer whales, but they're really the biggest kind of dolphin!",
-     "A male orca's back fin can be taller than a grown-up person.",
-     "Orcas live in families called pods, and each pod has its own calls.",
-     "Orcas sometimes leap right out of the water. That's called breaching!"
+     "Male stag beetles wrestle with their big jaws, the way deer use their antlers.",
+     "A stag beetle can spend up to six years as a grub, deep in rotting wood.",
+     "Grown-up stag beetles live for only a few weeks in summer.",
+     "There are more kinds of beetles than any other kind of animal on Earth!"
     ]
    }
   ]
  },
  {
-  "key": "dinosaurs",
-  "name": "Dinosaurs",
-  "title": "The Dinosaurs",
-  "welcome": "Horns, crests and long, long necks! Meet dinosaurs that scientists have dug up.",
+  "key": "space",
+  "name": "Space",
+  "title": "Space Mission",
+  "welcome": "Blast off! Gravity is gentle up here, so the rings float high and drift down slowly.",
   "levels": [
    {
-    "n": 78,
-    "name": "Long-Neck Meadow",
-    "creature": "Brachiosaurus",
+    "n": 21,
+    "name": "Launch Pad",
+    "creature": "Rockets",
     "facts": [
-     "The first Brachiosaurus bones were found in Colorado in 1900.",
-     "Brachiosaurus means “arm lizard,” because its front legs were longer than its back legs.",
-     "Scientists think Brachiosaurus held its neck up high to reach leaves at the tops of trees.",
-     "Brachiosaurus didn't chew. It swallowed its leaves whole!"
+     "A rocket pushes hot gas out of its bottom really fast, and that pushes the rocket up!",
+     "To stay in orbit around Earth, a spacecraft zooms at about 17,500 miles an hour.",
+     "The Saturn V rocket that carried astronauts to the Moon was taller than a 30-story building.",
+     "A rocket can reach orbit around Earth in only about nine minutes."
     ]
    },
    {
-    "n": 79,
-    "name": "Nesting Grounds",
-    "creature": "Oviraptors",
+    "n": 22,
+    "name": "Satellite Spin",
+    "creature": "Satellites",
     "facts": [
-     "The first Oviraptor was found in Mongolia in 1923, near a nest of eggs.",
-     "Oviraptor means “egg thief,” because scientists first thought it was stealing the eggs.",
-     "Later, fossils of its relatives were found sitting on their own nests, just like birds.",
-     "Oviraptor had a beak and no teeth."
+     "The very first satellite, Sputnik 1, was about the size of a beach ball.",
+     "Thousands of satellites circle Earth, helping with maps, weather and phone calls.",
+     "The Moon is Earth's own natural satellite!",
+     "Satellites use solar panels to make electricity from sunlight."
     ]
    },
    {
-    "n": 80,
-    "name": "Hatchling Hop",
-    "creature": "Maiasaura Babies",
+    "n": 23,
+    "name": "Space Station",
+    "creature": "Robot Arms",
     "facts": [
-     "In 1978, a nest of baby Maiasaura was found in Montana.",
-     "Maiasaura means “good mother lizard.”",
-     "Scientists think Maiasaura parents brought food to their babies in the nest.",
-     "Maiasaura nested close together in big groups, the way many seabirds do today.",
-     "Maiasaura is the state dinosaur of Montana."
+     "The International Space Station zooms all the way around Earth about 16 times every day.",
+     "Astronauts on the space station see about 16 sunrises and 16 sunsets every day!",
+     "The station's big robot arm can move along the outside of the station, end over end like an inchworm.",
+     "The space station is about as big as a football field."
     ]
    },
    {
-    "n": 81,
-    "name": "Triceratops Trail",
-    "creature": "Triceratops",
+    "n": 24,
+    "name": "Space Garden",
+    "creature": "Space Flowers",
     "facts": [
-     "When the first Triceratops horns were found near Denver in 1887, scientists thought they came from a giant bison!",
-     "Triceratops means “three-horned face.”",
-     "Lots of Triceratops fossils have been found in Montana, Wyoming and the Dakotas.",
-     "Triceratops had a big bony frill at the back of its head."
+     "Astronauts have grown lettuce on the space station, and got to eat it!",
+     "Zinnia flowers bloomed on the space station in 2016.",
+     "With no 'down' to feel in space, plants use light to tell which way to grow.",
+     "Space plants grow in little pillows of soil, with water fed right to their roots."
     ]
    },
    {
-    "n": 82,
-    "name": "Thumbs Up",
-    "creature": "Iguanodon",
+    "n": 25,
+    "name": "Asteroid Belt",
+    "creature": "Asteroid Landers",
     "facts": [
-     "Iguanodon was named in 1825, one of the very first dinosaurs to get a name.",
-     "At first, scientists thought its thumb spike was a horn on its nose!",
-     "In 1878, coal miners in Belgium found dozens of Iguanodon skeletons together.",
-     "Iguanodon means “iguana tooth,” because its teeth looked like an iguana's."
+     "Most asteroids live in the asteroid belt, between Mars and Jupiter.",
+     "Some asteroids even have their own tiny moons!",
+     "The OSIRIS-REx probe scooped up dust from the asteroid Bennu and brought it back to Earth in 2023.",
+     "Scientists use big telescopes to keep track of asteroids and where they are going."
     ]
    },
    {
-    "n": 83,
-    "name": "Crest Lagoon",
-    "creature": "Parasaurolophus",
+    "n": 26,
+    "name": "Meteor Shower",
+    "creature": "Mars Rovers",
     "facts": [
-     "The first Parasaurolophus was found in Alberta, Canada, in 1920.",
-     "Its long crest was hollow inside, like a trumpet.",
-     "Scientists think Parasaurolophus could honk through its crest to call to each other.",
-     "Parasaurolophus was a duck-billed dinosaur, with a wide, flat snout."
+     "Mars looks red because its dust is full of rust!",
+     "The Curiosity rover on Mars is about the size of a car.",
+     "The Perseverance rover brought a little helicopter to Mars, and it flew!",
+     "Shooting stars are tiny bits of space dust burning up as they zoom into the air."
     ]
    },
    {
-    "n": 84,
-    "name": "Stegosaurus Steps",
-    "creature": "Stegosaurus",
+    "n": 27,
+    "name": "Black Hole",
+    "creature": "Space Crystals",
     "facts": [
-     "The first Stegosaurus bones were found in Colorado in 1877.",
-     "Stegosaurus is the state fossil of Colorado.",
-     "Its tail spikes are nicknamed the “thagomizer,” a name that started as a joke in a cartoon!",
-     "The plates on its back stood up in two rows."
+     "A black hole pulls so hard that not even light can escape from it!",
+     "There is a giant black hole in the middle of our own galaxy, the Milky Way.",
+     "Scientists took the very first picture of a black hole in 2019.",
+     "Some meteorites that fall to Earth have tiny diamonds inside them!"
     ]
    },
    {
-    "n": 85,
-    "name": "Styracosaurus Springs",
-    "creature": "Styracosaurus",
+    "n": 28,
+    "name": "Gravity Waves",
+    "creature": "Robots",
     "facts": [
-     "Styracosaurus was first found in Alberta, Canada, in 1913.",
-     "Its name means “spiked lizard,” for the long spikes on its frill.",
-     "Styracosaurus had one long horn on its nose.",
-     "Many dinosaur fossils have been found in Dinosaur Provincial Park, in Alberta."
+     "On Jupiter, gravity is so strong you would weigh more than twice as much as on Earth.",
+     "Astronauts on the space station float because they are falling around Earth all the time!",
+     "A robot astronaut named Robonaut went to work on the space station.",
+     "Gravity is what keeps the Moon going around Earth."
     ]
    },
    {
-    "n": 86,
-    "name": "Spinosaurus River",
-    "creature": "Spinosaurus",
+    "n": 29,
+    "name": "Wormholes",
+    "creature": "Rocket Planes",
     "facts": [
-     "The first Spinosaurus bones were found in Egypt in 1912.",
-     "Those first bones were lost in World War II, so scientists only had drawings and photos of them.",
-     "New Spinosaurus fossils found in Morocco helped scientists learn what it looked like.",
-     "Spinosaurus had a tall sail on its back, made of very long spines."
+     "The space shuttle took off like a rocket and landed on a runway like a plane.",
+     "The space shuttle's cargo bay was big enough to carry a school bus!",
+     "Space shuttles helped build the International Space Station.",
+     "A wormhole is an idea from science: a shortcut through space. No one has ever found a real one!"
     ]
    },
    {
-    "n": 87,
-    "name": "Rex Ridge",
-    "creature": "Tyrannosaurus rex",
+    "n": 30,
+    "name": "Deep Space",
+    "creature": "Space Probes",
     "facts": [
-     "The T. rex that gave the dinosaur its name was found in Montana in 1902.",
-     "The T. rex called Sue was found in South Dakota in 1990, and named after Sue Hendrickson, who found it.",
-     "Tyrannosaurus rex means “tyrant lizard king.”",
-     "T. rex had short arms with just two fingers on each hand."
+     "Voyager 1 is the farthest spacecraft from Earth: more than 15 billion miles away!",
+     "The Voyager probes carry a golden record with music and sounds from Earth.",
+     "Voyager 1 launched in 1977, and it is still sending messages home.",
+     "A radio message from Voyager 1 takes almost a whole day to reach Earth."
     ]
    }
   ]

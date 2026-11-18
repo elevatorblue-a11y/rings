@@ -3,7 +3,7 @@
 :root {
   --bg: #f3ece4; --ink: #3a2320; --ink-soft: #7a5a52; --plate: #fffaf0; --plate-edge: #e6d7c3;
   --butter: #f6c445; --butter-deep: #c98d16; --butter-soft: #fbe6a6; --red: #d8443b; --chip-ink: #4a2a0a;
-  --ocean: #e0574a; --desert: #1fa7a8; --space: #2a2540; --rainforest: #2f8a4c; --arctic: #3f86b8; --savanna: #c08a12; --dinosaurs: #7d4f8a;
+  --ocean: #e0574a; --desert: #1fa7a8; --space: #2a2540; --rainforest: #2f8a4c; --arctic: #3f86b8; --savanna: #c08a12; --bugs: #5f67c0;
   --ring-1: #ff549e; --ring-2: #ffdb2e; --ring-3: #61e07a; --ring-4: #ff8f1f; --ring-5: #a875ff;
   --bezel: #1b1412; --on-shell: #fffaf0;
   --display: "Fredoka", "Arial Rounded MT Bold", ui-rounded, system-ui, sans-serif;
@@ -13,13 +13,13 @@
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
     --bg: #1d1714; --ink: #f6e9dc; --ink-soft: #c2a89a; --plate: #2c231f; --plate-edge: #46382f;
-    --butter-soft: #4d3d14; --red: #ff7b6b; --space: #4a4370; --savanna: #d9a02a; --dinosaurs: #a87ab6; --bezel: #0b0807;
+    --butter-soft: #4d3d14; --red: #ff7b6b; --space: #4a4370; --savanna: #d9a02a; --bugs: #9ea4ec; --bezel: #0b0807;
     color-scheme: dark;
   }
 }
 :root[data-theme="dark"] {
   --bg: #1d1714; --ink: #f6e9dc; --ink-soft: #c2a89a; --plate: #2c231f; --plate-edge: #46382f;
-  --butter-soft: #4d3d14; --red: #ff7b6b; --space: #4a4370; --savanna: #d9a02a; --dinosaurs: #a87ab6; --bezel: #0b0807;
+  --butter-soft: #4d3d14; --red: #ff7b6b; --space: #4a4370; --savanna: #d9a02a; --bugs: #9ea4ec; --bezel: #0b0807;
   color-scheme: dark;
 }
 
@@ -99,8 +99,8 @@ p { margin: 0; }
 .promises li { font: 700 0.85rem var(--body); color: var(--ink); background: var(--butter-soft); border-radius: 999px; padding: 4px 12px; }
 /* One big phone whose screen takes turns showing three worlds. All three pictures are the same iPhone in the same spot,
    stacked, so the phone itself never moves (as Apple asks for its iPhone pictures): only the game on its screen changes.
-   The Ocean sits underneath, always showing; the Rain Forest and then the Dinosaurs fade in over it, and the Dinosaurs
-   fade back out to the Ocean. Each world shows for 3.5 s, with a 1 s fade. */
+   The Ocean sits underneath, always showing; the Rain Forest and then Tiny Bugs fade in over it, and Tiny Bugs
+   fades back out to the Ocean. Each world shows for 3.5 s, with a 1 s fade. */
 .hero-phones { position: relative; z-index: 2; display: grid; justify-items: center; padding-block: 12px; }
 .hero-phones .phone { grid-area: 1 / 1; width: min(100%, 290px); }     /* about as tall as the text box beside it */
 .hero-phones .second, .hero-phones .third { opacity: 0; animation: 13.5s ease-in-out infinite; }
