@@ -8,19 +8,26 @@
   --bezel: #1b1412; --on-shell: #fffaf0;
   --display: "Fredoka", "Arial Rounded MT Bold", ui-rounded, system-ui, sans-serif;
   --body: "Nunito Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --shell-mix: 100%; --gloss: 0.2; --shadow: rgba(58, 35, 32, 0.18);
   color-scheme: light;
 }
+/* Dark: a calm deep-water blue instead of near-black, softer off-white text, a gentler coral for headlines, and the
+   world-colour shells blended a little toward the background so they glow rather than glare. The site follows the
+   phone or computer's setting until the visitor picks one with the switch in the top bar (site.js), which sets
+   data-theme on <html> (the small script in each page's <head> does it before anything is drawn, so there's no flash). */
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --bg: #1d1714; --ink: #f6e9dc; --ink-soft: #c2a89a; --plate: #2c231f; --plate-edge: #46382f;
-    --butter-soft: #4d3d14; --red: #ff7b6b; --space: #4a4370; --savanna: #d9a02a; --bugs: #9ea4ec; --bezel: #0b0807;
+    --bg: #1b2130; --ink: #ebe5dc; --ink-soft: #b5aea6; --plate: #252c3c; --plate-edge: #39425a;
+    --butter-soft: #4a4226; --red: #ef9c88; --space: #57508a; --savanna: #c99a35; --bugs: #8f96dc; --bezel: #0b0807;
+    --shell-mix: 68%; --gloss: 0.08; --shadow: rgba(0, 0, 0, 0.35);
     color-scheme: dark;
   }
 }
 :root[data-theme="dark"] {
-  --bg: #1d1714; --ink: #f6e9dc; --ink-soft: #c2a89a; --plate: #2c231f; --plate-edge: #46382f;
-  --butter-soft: #4d3d14; --red: #ff7b6b; --space: #4a4370; --savanna: #d9a02a; --bugs: #9ea4ec; --bezel: #0b0807;
-  color-scheme: dark;
+  --bg: #1b2130; --ink: #ebe5dc; --ink-soft: #b5aea6; --plate: #252c3c; --plate-edge: #39425a;
+    --butter-soft: #4a4226; --red: #ef9c88; --space: #57508a; --savanna: #c99a35; --bugs: #8f96dc; --bezel: #0b0807;
+    --shell-mix: 68%; --gloss: 0.08; --shadow: rgba(0, 0, 0, 0.35);
+    color-scheme: dark;
 }
 
 * { box-sizing: border-box; }
@@ -50,16 +57,30 @@ p { margin: 0; }
 .topbar { display: flex; align-items: center; justify-content: space-between; gap: 12px 24px; flex-wrap: wrap; padding-block: 18px 0; }
 .brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; color: var(--red); font: 600 1.6rem var(--display); }
 .brand img { width: 42px; height: 42px; border-radius: 10px; box-shadow: 0 2px 6px rgba(0, 0, 0, 0.18); }
-.topnav { display: flex; flex-wrap: wrap; gap: 4px 18px; }
+.topnav { display: flex; flex-wrap: wrap; gap: 4px 18px; margin-left: auto; }
 .topnav a { color: var(--ink); text-decoration: none; font-weight: 700; font-size: 0.98rem; padding: 4px 0; }
 .topnav a:hover { color: var(--red); }
+/* The light/dark switch: a round button showing the moon in light mode and the sun in dark mode. */
+.theme-toggle {
+  flex: none; width: 42px; height: 42px; display: grid; place-items: center; cursor: pointer; padding: 0;
+  border-radius: 50%; border: 1.5px solid var(--plate-edge); background: var(--plate); color: var(--ink);
+  box-shadow: 0 2px 0 rgba(0, 0, 0, 0.1);
+}
+.theme-toggle:hover { color: var(--red); }
+.theme-toggle svg { width: 22px; height: 22px; }
+.theme-toggle .sun { display: none; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .theme-toggle .sun { display: block; } :root:not([data-theme="light"]) .theme-toggle .moon { display: none; } }
+:root[data-theme="dark"] .theme-toggle .sun { display: block; }
+:root[data-theme="dark"] .theme-toggle .moon { display: none; }
+/* On phones the links drop to their own row, and the switch stays in the top-right corner beside the name. */
+@media (max-width: 640px) { .topnav { order: 3; flex-basis: 100%; margin-left: 0; } .theme-toggle { margin-left: auto; } }
 
 /* The toy's plastic shell, with a screw in each corner. */
 .shell {
   --shell: var(--ocean);
   position: relative; border-radius: clamp(28px, 4vw, 44px); padding: clamp(18px, 3vw, 34px);
-  background: linear-gradient(180deg, rgba(255, 255, 255, 0.2), rgba(255, 255, 255, 0) 38%), var(--shell);
-  box-shadow: inset 0 2px 0 rgba(255, 255, 255, 0.35), inset 0 -7px 0 rgba(0, 0, 0, 0.16), 0 14px 34px rgba(58, 35, 32, 0.18);
+  background: linear-gradient(180deg, rgba(255, 255, 255, var(--gloss)), rgba(255, 255, 255, 0) 38%), color-mix(in srgb, var(--shell) var(--shell-mix), var(--bg));
+  box-shadow: inset 0 2px 0 rgba(255, 255, 255, 0.35), inset 0 -7px 0 rgba(0, 0, 0, 0.16), 0 14px 34px var(--shadow);
 }
 .screw {
   position: absolute; width: 14px; height: 14px; border-radius: 50%;
