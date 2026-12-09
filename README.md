@@ -1,7 +1,7 @@
-# Rings!
+# Bubble Rings!
 
-The website for Rings!, a water ring-toss game for iPhone: pump the bubbles, tilt to steer, and land the rings on
-friendly creatures across seven worlds.
+The website for Bubble Rings!, the classic water ring toss for iPhone: send bubbles up, tilt to steer, and land every
+ring on friendly animals across seven worlds.
 
 - Home: index.html
 - Help: support.html
