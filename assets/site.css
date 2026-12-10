@@ -60,6 +60,8 @@ p { margin: 0; }
 .topnav { display: flex; flex-wrap: wrap; gap: 4px 18px; margin-left: auto; }
 .topnav a { color: var(--ink); text-decoration: none; font-weight: 700; font-size: 0.98rem; padding: 4px 0; }
 .topnav a:hover { color: var(--red); }
+/* Five links (Shop added) must fit on one line on a phone: tighter gaps and slightly smaller words below 430px. */
+@media (max-width: 430px) { .topnav { gap: 4px 12px; } .topnav a { font-size: 0.9rem; } }
 /* The light/dark switch: a round button showing the moon in light mode and the sun in dark mode. */
 .theme-toggle {
   flex: none; width: 42px; height: 42px; display: grid; place-items: center; cursor: pointer; padding: 0;
